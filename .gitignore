@@ -1,0 +1,52 @@
+# Ignore common Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Ignore data and model files
+*.pt
+*.pth
+*.weights
+*.onnx
+
+# Ignore datasets
+data/
+crater_dataset_yolo/
+LRO_DATA/
+
+# Ignore training runs
+runs/
+tests/
+
+# Ignore config files (except .md)
+*.yaml
+*.yml
+*.json
+*.csv
+*.txt
+*.pdf
+
+# Ignore copies of old code
+archive/
+
+# Ignore images (except in plot/)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+!pics/*.png
+!pics/*.jpg
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
